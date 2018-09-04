@@ -15,15 +15,15 @@ And implement ```getRootFragment```, that's where you gonna put your Fragment In
 
 ```kotlin
 override fun getRootFragment(position: Int): Fragment {
-        return when (position) {
-            0 -> FirstFragment()
-            1 -> SecondFragment()
-            2 -> ThirdFragment()
-            3 -> FourthFragment()
-            4 -> FifthFragment()
-            else -> ThirdFragment()
-        }
+    return when (position) {
+        0 -> FirstFragment()
+        1 -> SecondFragment()
+        2 -> ThirdFragment()
+        3 -> FourthFragment()
+        4 -> FifthFragment()
+        else -> ThirdFragment()
     }
+}
 ```
 
 When this is done, you need do implement ```BottomNavigationView.OnNavigationItemSelectedListener``` just like you always do but call ```updateStack``` there sending the position:
@@ -36,30 +36,30 @@ And:
 
 ```kotlin
 override fun onNavigationItemSelected(item: MenuItem): Boolean {
-        return when (item.itemId) {
-            R.id.navigation_first -> {
-                updateStack(0)
-                true
-            }
-            R.id.navigation_second -> {
-                updateStack(1)
-                true
-            }
-            R.id.navigation_third -> {
-                updateStack(2)
-                true
-            }
-            R.id.navigation_fourth -> {
-                updateStack(3)
-                true
-            }
-            R.id.navigation_fifth -> {
-                updateStack(4)
-                true
-            }
-            else -> false
+    return when (item.itemId) {
+        R.id.navigation_first -> {
+            updateStack(0)
+            true
         }
+        R.id.navigation_second -> {
+            updateStack(1)
+            true
+        }
+        R.id.navigation_third -> {
+            updateStack(2)
+            true
+        }
+        R.id.navigation_fourth -> {
+            updateStack(3)
+            true
+        }
+        R.id.navigation_fifth -> {
+            updateStack(4)
+            true
+        }
+        else -> false
     }
+}
 ```
 
 So, your activity gonna looks like this:
