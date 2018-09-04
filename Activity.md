@@ -26,7 +26,7 @@ override fun getRootFragment(position: Int): Fragment {
     }
 ```
 
-When this is done, you need do implement ```BottomNavigationView.OnNavigationItemSelectedListener``` just like you always do but call ```updateStack``` there:
+When this is done, you need do implement ```BottomNavigationView.OnNavigationItemSelectedListener``` just like you always do but call ```updateStack``` there sending the position:
 
 ```kotlin
 class MainActivity : BaseStackActivity(R.id.contentLayout, 2), BottomNavigationView.OnNavigationItemSelectedListener
