@@ -1,4 +1,4 @@
-First, your activity need to extend ```BaseStackActivity``` and fill the two required params:
+To start, your activity need to extend ```BaseStackActivity``` and fill the two required params:
 1. The _resource id_ from the container (Frame Layout) where the fragments gonna be inflated;
 2. The start position of the Bottom Navigation View;
 
